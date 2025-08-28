@@ -1,3 +1,9 @@
+** UpKraft Student DashBoard UI using React-19 and Tailwind 4.1 ** 
+instal npm 
+in bash: npm create vite@latest 
+npm install 
+npm install react-router-dom lucide-react framer-motion 
+npm intsall tailwindcss/vite
 Here is the Screenshot of the UI How it looks
 <HOME>
 <img width="1336" height="589" alt="Screenshot 2025-08-28 162541" src="https://github.com/user-attachments/assets/f1e670d9-7fb4-4638-bbb7-8ebcd60b50b2" />
