@@ -1,4 +1,5 @@
-** UpKraft Student DashBoard UI using React-19 and Tailwind 4.1 ** 
+### ** UpKraft Student DashBoard UI using React-19 and Tailwind 4.1 ** ###
+\n
 instal npm 
 in bash: npm create vite@latest 
 npm install 
